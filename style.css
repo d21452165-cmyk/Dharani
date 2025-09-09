@@ -1,0 +1,64 @@
+body {
+
+  font-family: Arial, sans-serif;
+
+  margin: 40px;
+
+  background: #f9f9f9;
+
+}
+
+.container {
+
+  max-width: 700px;
+
+  margin: auto;
+
+  background: #fff;
+
+  padding: 25px 30px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 0 20px rgba(0,0,0,0.07);
+
+}
+
+h1, h2 {
+
+  color: #2563eb;
+
+}
+
+.section {
+
+  margin-bottom: 30px;
+
+}
+
+.contact-info {
+
+  font-size: 1.07em;
+
+}
+
+.skills-list {
+
+  list-style: disc inside;
+
+}
+
+a {
+
+  color: #2563eb;
+
+  text-decoration: none;
+
+}
+
+a:hover {
+
+  text-decoration: underline;
+
+}
+
